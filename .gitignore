@@ -1,0 +1,53 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+*.pro.user*
+*.pro*.user*
+*.hpp~*
+*.cpp~*
+
+.directory
+.build*
+build*
+CMakeLists.txt.*
+*~*
+.vscode
+*.gcov
+*.pyc
+.vs
+.DS_Store
+shared/translations/*.lang
+CMakeSettings.json
+.venv
+private
+
